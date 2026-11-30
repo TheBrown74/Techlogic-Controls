@@ -1,0 +1,182 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Techlogic &amp; Controls Solutions, LLC</title>
+<meta name="description" content="Industrial controls, PLC programming, protective relay engineering, and system integration.">
+<style>
+  :root{
+    --navy:#16436b; --navy-dark:#0f3252; --amber:#f5a623;
+    --ink:#1f2d3a; --muted:#5a6b7a; --line:#e3e8ee;
+    --bg:#ffffff; --bg-alt:#f4f7fa;
+  }
+  *{box-sizing:border-box;}
+  html{scroll-behavior:smooth;}
+  body{
+    margin:0; color:var(--ink); background:var(--bg);
+    font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;
+    line-height:1.65;
+  }
+  a{color:inherit;}
+  .wrap{max-width:1100px; margin:0 auto; padding:0 24px;}
+
+  /* Header */
+  header{position:sticky; top:0; z-index:20; background:#fff; border-bottom:1px solid var(--line);}
+  .bar{display:flex; align-items:center; justify-content:space-between; gap:16px; padding:14px 0;}
+  .brand{display:flex; flex-direction:column; text-decoration:none; line-height:1;}
+  .brand .word{font-size:26px; font-weight:800; letter-spacing:.5px;}
+  .brand .word .t1{color:var(--navy);}
+  .brand .word .t2{color:var(--amber);}
+  .brand .sub{margin-top:4px; font-size:10.5px; font-weight:700; letter-spacing:2.5px; color:var(--muted);}
+  .wave{display:block; margin-top:5px;}
+  nav a{margin-left:24px; text-decoration:none; font-weight:600; font-size:15px; color:var(--navy); white-space:nowrap;}
+  nav a:hover{color:var(--amber);}
+  nav a.cta{background:var(--amber); color:var(--navy-dark); padding:9px 16px; border-radius:8px;}
+  nav a.cta:hover{color:var(--navy-dark); filter:brightness(1.05);}
+
+  /* Hero */
+  .hero{background:var(--navy); color:#fff; padding:84px 0;}
+  .hero h1{margin:0 0 16px; font-size:40px; line-height:1.15; font-weight:800; letter-spacing:.3px;}
+  .hero h1 .hl{color:var(--amber);}
+  .hero p{margin:0 0 28px; max-width:640px; font-size:18px; color:#cdd8e4;}
+  .btn{display:inline-block; text-decoration:none; font-weight:700; border-radius:8px; padding:13px 24px;}
+  .btn.primary{background:var(--amber); color:var(--navy-dark);}
+  .btn.ghost{border:1px solid #3c6186; color:#fff; margin-left:12px;}
+  .btn:hover{filter:brightness(1.05);}
+
+  /* Sections */
+  section{padding:72px 0;}
+  .alt{background:var(--bg-alt);}
+  .kicker{font-size:12.5px; font-weight:700; letter-spacing:2.5px; color:var(--amber); text-transform:uppercase; margin:0 0 8px;}
+  h2{margin:0 0 14px; font-size:30px; font-weight:800; color:var(--navy);}
+  .lead{max-width:720px; color:var(--muted); font-size:17px; margin:0 0 36px;}
+
+  .grid{display:grid; grid-template-columns:repeat(auto-fit,minmax(280px,1fr)); gap:20px;}
+  .card{background:#fff; border:1px solid var(--line); border-radius:12px; padding:26px;}
+  .card .mk{width:40px; height:4px; background:var(--amber); border-radius:2px; margin-bottom:16px;}
+  .card h3{margin:0 0 8px; font-size:18px; color:var(--navy); font-weight:700;}
+  .card p{margin:0; color:var(--muted); font-size:15px;}
+
+  .about-grid{display:grid; grid-template-columns:1.3fr 1fr; gap:48px; align-items:start;}
+  .stats{display:grid; grid-template-columns:1fr 1fr; gap:18px;}
+  .stat{background:#fff; border:1px solid var(--line); border-radius:12px; padding:22px;}
+  .stat .n{font-size:30px; font-weight:800; color:var(--navy);}
+  .stat .l{font-size:13px; color:var(--muted); margin-top:4px;}
+
+  /* Contact */
+  .contact-card{background:var(--navy); color:#fff; border-radius:16px; padding:48px; display:grid; grid-template-columns:1fr 1fr; gap:40px; align-items:center;}
+  .contact-card h2{color:#fff;}
+  .contact-card p{color:#cdd8e4; margin:0 0 24px;}
+  .cinfo div{margin-bottom:14px; font-size:16px;}
+  .cinfo span{display:inline-block; width:92px; color:var(--amber); font-weight:700;}
+  .cinfo a{color:#fff; text-decoration:none;}
+  .cinfo a:hover{color:var(--amber);}
+
+  footer{background:var(--navy-dark); color:#9fb3c7; padding:26px 0; font-size:14px;}
+  footer .bar{flex-wrap:wrap;}
+
+  @media(max-width:760px){
+    .hero h1{font-size:30px;}
+    h2{font-size:24px;}
+    nav a{margin-left:16px; font-size:14px;}
+    nav a:first-child{display:none;}
+    .about-grid{grid-template-columns:1fr; gap:28px;}
+    .contact-card{grid-template-columns:1fr; padding:32px;}
+    .btn.ghost{margin-left:0; margin-top:10px; display:inline-block;}
+  }
+</style>
+</head>
+<body>
+
+<header>
+  <div class="wrap bar">
+    <a class="brand" href="#top" aria-label="Techlogic and Controls Solutions home">
+      <span class="word"><span class="t1">TECH</span><span class="t2">LOGIC</span></span>
+      <svg class="wave" width="150" height="10" viewBox="0 0 150 10" aria-hidden="true">
+        <polyline points="2,8 24,8 24,2 46,2 46,8 68,8 68,2 90,2 90,8 112,8 112,2 134,2 134,8 148,8"
+          fill="none" stroke="#16436b" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+      </svg>
+      <span class="sub">&amp; CONTROLS SOLUTIONS, LLC</span>
+    </a>
+    <nav>
+      <a href="#services">Services</a>
+      <a href="#about">About</a>
+      <a class="cta" href="#contact">Contact</a>
+    </nav>
+  </div>
+</header>
+
+<a id="top"></a>
+<section class="hero">
+  <div class="wrap">
+    <h1>Industrial controls, engineered to <span class="hl">run reliably.</span></h1>
+    <p>PLC and controls programming, protective relay engineering, and system integration for power generation, substation, and industrial automation projects.</p>
+    <a class="btn primary" href="#contact">Request a quote</a>
+    <a class="btn ghost" href="#services">View services</a>
+  </div>
+</section>
+
+<section id="services">
+  <div class="wrap">
+    <p class="kicker">What we do</p>
+    <h2>Capabilities</h2>
+    <p class="lead">Full-lifecycle controls work — from protection schemes and panel design through programming, commissioning, and field testing.</p>
+    <div class="grid">
+      <div class="card"><div class="mk"></div><h3>PLC &amp; Controls Programming</h3><p>Structured Text and ladder logic for industrial automation and generator control platforms.</p></div>
+      <div class="card"><div class="mk"></div><h3>Protective Relay Engineering</h3><p>Relay configuration, protection settings, and coordination for substation and generation systems.</p></div>
+      <div class="card"><div class="mk"></div><h3>SCADA &amp; RTAC Integration</h3><p>Automation controller programming, HMI development, and data integration across your plant.</p></div>
+      <div class="card"><div class="mk"></div><h3>Substation &amp; Protection Schemes</h3><p>Design and implementation of protection and control schemes for new builds and upgrades.</p></div>
+      <div class="card"><div class="mk"></div><h3>Generator Systems &amp; Load Bank Testing</h3><p>Commissioning, load bank testing, and performance verification for standby and prime power.</p></div>
+      <div class="card"><div class="mk"></div><h3>Panel Design &amp; System Integration</h3><p>Control panel design, fabrication support, and end-to-end system integration.</p></div>
+    </div>
+  </div>
+</section>
+
+<section id="about" class="alt">
+  <div class="wrap">
+    <div class="about-grid">
+      <div>
+        <p class="kicker">Who we are</p>
+        <h2>Controls expertise you can build on</h2>
+        <p class="lead" style="margin-bottom:0;">Techlogic &amp; Controls Solutions, LLC delivers protection, automation, and integration services for power and industrial clients. We work hands-on across programming, configuration, and field commissioning to make sure systems perform the way the design intended — on schedule and to spec.</p>
+      </div>
+      <div class="stats">
+        <div class="stat"><div class="n">24/7</div><div class="l">Commissioning &amp; field support</div></div>
+        <div class="stat"><div class="n">End&#8209;to&#8209;end</div><div class="l">Design through testing</div></div>
+        <div class="stat"><div class="n">SEL</div><div class="l">Protective relay platforms</div></div>
+        <div class="stat"><div class="n">PLC</div><div class="l">Multi-platform programming</div></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="contact">
+  <div class="wrap">
+    <div class="contact-card">
+      <div>
+        <p class="kicker" style="color:var(--amber)">Get in touch</p>
+        <h2>Let's talk about your project</h2>
+        <p>Send over the scope and we'll get back to you with next steps.</p>
+        <a class="btn primary" href="mailto:info@techlogiccontrols.com">Email us</a>
+      </div>
+      <div class="cinfo">
+        <div><span>Email</span><a href="mailto:info@techlogiccontrols.com">info@techlogiccontrols.com</a></div>
+        <div><span>Phone</span><a href="tel:+10000000000">(000) 000-0000</a></div>
+        <div><span>Location</span>Your City, State</div>
+        <div><span>Hours</span>Mon–Fri, 8am–5pm</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap bar">
+    <div>&copy; <span id="yr"></span> Techlogic &amp; Controls Solutions, LLC. All rights reserved.</div>
+    <div>Industrial Controls &middot; Protection &middot; Integration</div>
+  </div>
+</footer>
+
+<script>document.getElementById('yr').textContent=new Date().getFullYear();</script>
+</body>
+</html>
